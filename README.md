@@ -21,7 +21,15 @@ Python章节练习题，python题库，python学习笔记，python背记手册
 
 选题+开题报告+任务书+程序定制+安装调试+论文+答辩ppt  都可以做
 
-
+![1.jpg](imgs%2F1.jpg)
+![7.jpg](imgs%2F7.jpg)
+![2.jpg](imgs%2F2.jpg)
+![3.jpg](imgs%2F3.jpg)
+![6.jpg](imgs%2F6.jpg)
+![4.jpg](imgs%2F4.jpg)
+![5.jpg](imgs%2F5.jpg)
+![8.jpg](imgs%2F8.jpg)
+![9.jpg](imgs%2F9.jpg)
 
 
 
